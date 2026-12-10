@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0f">
+    <meta name="description" content="A private, thoughtful assessment to explore how you learn best.">
+    <title>Personal Learning Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <i class="shape shape-square"></i><i class="shape shape-triangle"></i>
+      <i class="shape shape-diamond"></i><i class="shape shape-square shape-small"></i>
+      <i class="shape shape-triangle shape-small"></i><i class="shape shape-diamond shape-small"></i>
+      <i class="shape shape-square shape-tiny"></i><i class="shape shape-triangle shape-tiny"></i>
+      <i class="shape shape-diamond shape-tiny"></i><i class="shape shape-square shape-tiny"></i>
+    </div>
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Personal Learning Profile home">
+        <span class="mark">LP<span class="mark-dot">.</span></span>
+        <span class="wordmark-copy">LEARNING<br>PROFILE</span>
+      </a>
+      <div class="creator" aria-label="Created by RED ICE (Jake)">
+        <span>Created by</span>
+        <strong class="glitch" data-text="RED ICE"><span class="red">RED</span> <span class="blue">ICE</span></strong>
+        <span class="creator-name">( <span>Jake</span> )</span>
+      </div>
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <span></span>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <span></span>
+        <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+      </div>
+    </header>
+    <main id="app" class="app-shell" aria-live="polite"></main>
+    <footer class="footer">
+      <span class="status-dot"></span>
+      <span id="privacy-note">Private by design · Your answers stay in this browser</span>
+      <span class="footer-mark">NO SCORE. JUST YOUR WAY.</span>
+    </footer>
+  </body>
+</html>
